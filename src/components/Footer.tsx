@@ -6,7 +6,7 @@ export default function Footer() {
 
   return (
     <footer className="border-t">
-      <div className="flex-center p-5">&copy; {currentYear} {APP_NAME}. All Rights Reserved</div>
+      <div className="flex-center p-5">&copy; {currentYear} {APP_NAME}. All Rights Reserved.</div>
     </footer>
   )
 }
